@@ -1,104 +1,124 @@
 {
- "updated": "2026-11-28T16:38+05:00",
+ "updated": "2026-11-29T16:47+05:00",
  "items": [
   {
    "full_name": "Marvisak/VIctory",
    "url": "https://github.com/Marvisak/VIctory",
    "description": "An attempt at running GTA VI on PC",
-   "stars": 13973,
+   "stars": 14256,
    "language": "Rust",
-   "stars_per_day": 3052.9,
+   "stars_per_day": 2553.4,
    "image": "https://opengraph.githubassets.com/1/Marvisak/VIctory",
-   "featured": false
-  },
-  {
-   "full_name": "fxceless/victory-fork",
-   "url": "https://github.com/fxceless/victory-fork",
-   "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
-   "stars": 3372,
-   "language": "Rust",
-   "stars_per_day": 903.3,
-   "image": "https://opengraph.githubassets.com/1/fxceless/victory-fork",
    "featured": false
   },
   {
    "full_name": "nexu-io/opengame",
    "url": "https://github.com/nexu-io/opengame",
    "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
-   "stars": 2637,
+   "stars": 3207,
    "language": "TypeScript",
-   "stars_per_day": 866.4,
+   "stars_per_day": 791.9,
    "image": "https://opengraph.githubassets.com/1/nexu-io/opengame",
    "featured": true
   },
   {
    "full_name": "Reukix/Reloc",
    "url": "https://github.com/Reukix/Reloc",
-   "description": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
-   "stars": 2096,
+   "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+   "stars": 2955,
    "language": "Swift",
-   "stars_per_day": 760.5,
+   "stars_per_day": 785.5,
    "image": "https://opengraph.githubassets.com/1/Reukix/Reloc",
+   "featured": false
+  },
+  {
+   "full_name": "fxceless/victory-fork",
+   "url": "https://github.com/fxceless/victory-fork",
+   "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
+   "stars": 3394,
+   "language": "Rust",
+   "stars_per_day": 716.1,
+   "image": "https://opengraph.githubassets.com/1/fxceless/victory-fork",
    "featured": false
   },
   {
    "full_name": "gary23w/f-ck_data_brokers",
    "url": "https://github.com/gary23w/f-ck_data_brokers",
-   "description": "fck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-   "stars": 1045,
+   "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+   "stars": 1536,
    "language": "Python",
-   "stars_per_day": 600.7,
+   "stars_per_day": 559.4,
    "image": "https://opengraph.githubassets.com/1/gary23w/f-ck_data_brokers",
    "featured": true
   },
   {
-   "full_name": "ZigZagBoi1/ScarlettPort",
-   "url": "https://github.com/ZigZagBoi1/ScarlettPort",
-   "description": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
-   "stars": 1447,
+   "full_name": "DoubleGhosty/cool_fox",
+   "url": "https://github.com/DoubleGhosty/cool_fox",
+   "description": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
+   "stars": 1153,
    "language": "Rust",
-   "stars_per_day": 354.3,
-   "image": "https://opengraph.githubassets.com/1/ZigZagBoi1/ScarlettPort",
-   "featured": false
-  },
-  {
-   "full_name": "os6/nospeaker",
-   "url": "https://github.com/os6/nospeaker",
-   "description": "make your macbook's trackpad talk using its haptic motor",
-   "stars": 2002,
-   "language": "Swift",
-   "stars_per_day": 334.7,
-   "image": "https://opengraph.githubassets.com/1/os6/nospeaker",
-   "featured": false
-  },
-  {
-   "full_name": "Avaneesh-Inamdar/Stream-Tube-Desktop",
-   "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
-   "description": "Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in",
-   "stars": 1724,
-   "language": "Rust",
-   "stars_per_day": 302.5,
-   "image": "https://opengraph.githubassets.com/1/Avaneesh-Inamdar/Stream-Tube-Desktop",
+   "stars_per_day": 369.1,
+   "image": "https://opengraph.githubassets.com/1/DoubleGhosty/cool_fox",
    "featured": false
   },
   {
    "full_name": "DeadInternetStudios/100x-engineer-skill",
    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
    "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-   "stars": 1350,
+   "stars": 2084,
    "language": "JavaScript",
-   "stars_per_day": 268.8,
+   "stars_per_day": 345.7,
    "image": "https://opengraph.githubassets.com/1/DeadInternetStudios/100x-engineer-skill",
    "featured": true
+  },
+  {
+   "full_name": "ZiZc3/VI-Patch",
+   "url": "https://github.com/ZiZc3/VI-Patch",
+   "description": "VI patches for PS5",
+   "stars": 782,
+   "language": "C",
+   "stars_per_day": 328.7,
+   "image": "https://opengraph.githubassets.com/1/ZiZc3/VI-Patch",
+   "featured": false
+  },
+  {
+   "full_name": "ZigZagBoi1/ScarlettPort",
+   "url": "https://github.com/ZigZagBoi1/ScarlettPort",
+   "description": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
+   "stars": 1651,
+   "language": "Rust",
+   "stars_per_day": 324.3,
+   "image": "https://opengraph.githubassets.com/1/ZigZagBoi1/ScarlettPort",
+   "featured": false
+  },
+  {
+   "full_name": "dazacode/vilauncher",
+   "url": "https://github.com/dazacode/vilauncher",
+   "description": "VILauncher by the VIPortLive team: install, update and play community game projects. You bring your own game build.",
+   "stars": 745,
+   "language": "Rust",
+   "stars_per_day": 305.1,
+   "image": "https://opengraph.githubassets.com/1/dazacode/vilauncher",
+   "featured": false
   },
   {
    "full_name": "zortos293/XSEmu",
    "url": "https://github.com/zortos293/XSEmu",
    "description": "Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.",
-   "stars": 954,
+   "stars": 1244,
    "language": "Rust",
-   "stars_per_day": 192.9,
+   "stars_per_day": 209.0,
    "image": "https://opengraph.githubassets.com/1/zortos293/XSEmu",
+   "featured": false
+  },
+  {
+   "full_name": "chanke17/KuroCat",
+   "url": "https://github.com/chanke17/KuroCat",
+   "description": "KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）",
+   "stars": 840,
+   "language": "C++",
+   "stars_per_day": 130.3,
+   "image": "https://opengraph.githubassets.com/1/chanke17/KuroCat",
    "featured": false
   }
  ]

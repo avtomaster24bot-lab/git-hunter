@@ -1,6 +1,21 @@
 {
  "days": [
   {
+   "date": "2026-11-29",
+   "count": 9,
+   "names": [
+    "chadyi/StudyOnTV",
+    "mankidev/antialgorithm",
+    "man15h/tellyscope",
+    "alexeyw/lot-map",
+    "xmz28/CarWithin",
+    "SamuelZ12/research-sources",
+    "sresarehumantoo/ARTEX-CC",
+    "neuregex/freefield",
+    "staryone/motlab"
+   ]
+  },
+  {
    "date": "2026-11-28",
    "count": 9,
    "names": [
@@ -106,8 +121,8 @@
    ]
   }
  ],
- "total": 63,
- "updated": "2026-11-28T16:38+05:00",
+ "total": 72,
+ "updated": "2026-11-29T16:47+05:00",
  "categories": [
   {
    "id": "ai",
