@@ -1,6 +1,21 @@
 {
  "days": [
   {
+   "date": "2026-11-30",
+   "count": 9,
+   "names": [
+    "Goblinmine/homelab-diagram",
+    "EL4CTEO/shrink-anything",
+    "Dodaios/ste80-humanizer",
+    "kubai087/kubai-icons",
+    "AdrianAlonsoDev/quilla",
+    "Aenvo/MuseLink",
+    "21stware/bowel",
+    "sa4hnd/YouDash",
+    "YusufCeng1z/ding"
+   ]
+  },
+  {
    "date": "2026-11-29",
    "count": 9,
    "names": [
@@ -121,8 +136,8 @@
    ]
   }
  ],
- "total": 72,
- "updated": "2026-11-29T16:47+05:00",
+ "total": 81,
+ "updated": "2026-11-30T18:18+05:00",
  "categories": [
   {
    "id": "ai",
