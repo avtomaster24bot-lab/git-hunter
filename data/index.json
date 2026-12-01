@@ -1,6 +1,21 @@
 {
  "days": [
   {
+   "date": "2026-12-02",
+   "count": 9,
+   "names": [
+    "sherwinvishesh/clara",
+    "fengyiqicoder/awesome-fable-5.2",
+    "erkamyaman/unslop-anything",
+    "Henglie/Evihcra",
+    "JimLiu/open-artifact",
+    "Mingo07-dev/Clean_your_phone",
+    "failsafe-security/artex",
+    "biolend83/tubehaus",
+    "Re13orn/IPA-Decrypt"
+   ]
+  },
+  {
    "date": "2026-11-30",
    "count": 9,
    "names": [
@@ -136,8 +151,8 @@
    ]
   }
  ],
- "total": 81,
- "updated": "2026-11-30T18:18+05:00",
+ "total": 90,
+ "updated": "2026-12-02T01:47+05:00",
  "categories": [
   {
    "id": "ai",
