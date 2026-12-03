@@ -1,6 +1,21 @@
 {
  "days": [
   {
+   "date": "2026-12-03",
+   "count": 9,
+   "names": [
+    "wrong-nebula/forma",
+    "simplexai-labs/linger",
+    "matheusmongarde/zapflow",
+    "marselnenaj/tiny-voca-de",
+    "RunanywhereAI/trnrt",
+    "ankurmans/caldrin-search-oss",
+    "my-name-is-alan/iDuanJu",
+    "mxhm11cr/LinuxRunner",
+    "mofan6/Moect"
+   ]
+  },
+  {
    "date": "2026-12-02",
    "count": 9,
    "names": [
@@ -151,8 +166,8 @@
    ]
   }
  ],
- "total": 90,
- "updated": "2026-12-02T01:47+05:00",
+ "total": 99,
+ "updated": "2026-12-03T06:52+05:00",
  "categories": [
   {
    "id": "ai",

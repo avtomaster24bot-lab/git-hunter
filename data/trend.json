@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-02T01:47+05:00",
+ "updated": "2026-12-03T06:52+05:00",
  "items": [
   {
-   "full_name": "Reukix/Reloc",
-   "url": "https://github.com/Reukix/Reloc",
-   "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-   "stars": 4463,
-   "language": "Swift",
-   "stars_per_day": 727.2,
-   "image": "https://opengraph.githubassets.com/1/Reukix/Reloc",
+   "full_name": "wrong-nebula/forma",
+   "url": "https://github.com/wrong-nebula/forma",
+   "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "stars": 967,
+   "language": "Rust",
+   "stars_per_day": 967.0,
+   "image": "https://opengraph.githubassets.com/1/wrong-nebula/forma",
+   "featured": true
+  },
+  {
+   "full_name": "mxhm11cr/WSM",
+   "url": "https://github.com/mxhm11cr/WSM",
+   "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+   "stars": 818,
+   "language": "C++",
+   "stars_per_day": 818.0,
+   "image": "https://opengraph.githubassets.com/1/mxhm11cr/WSM",
    "featured": false
   },
   {
-   "full_name": "nexu-io/opengame",
-   "url": "https://github.com/nexu-io/opengame",
-   "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-   "stars": 4505,
-   "language": "TypeScript",
-   "stars_per_day": 701.2,
-   "image": "https://opengraph.githubassets.com/1/nexu-io/opengame",
-   "featured": true
-  },
-  {
-   "full_name": "gary23w/f-ck_data_brokers",
-   "url": "https://github.com/gary23w/f-ck_data_brokers",
-   "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-   "stars": 3562,
-   "language": "Python",
-   "stars_per_day": 695.5,
-   "image": "https://opengraph.githubassets.com/1/gary23w/f-ck_data_brokers",
-   "featured": true
+   "full_name": "paipiange/uncensored-nsfw-ai-zh",
+   "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+   "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+   "stars": 857,
+   "language": "HTML",
+   "stars_per_day": 539.6,
+   "image": "https://opengraph.githubassets.com/1/paipiange/uncensored-nsfw-ai-zh",
+   "featured": false
   },
   {
    "full_name": "Nwflower/Reims-Go",
    "url": "https://github.com/Nwflower/Reims-Go",
    "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-   "stars": 1415,
+   "stars": 1796,
    "language": "Go",
-   "stars_per_day": 413.4,
+   "stars_per_day": 387.5,
    "image": "https://opengraph.githubassets.com/1/Nwflower/Reims-Go",
    "featured": false
   },
@@ -45,39 +45,39 @@
    "full_name": "antfu/img-auto-parallax",
    "url": "https://github.com/antfu/img-auto-parallax",
    "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
-   "stars": 525,
+   "stars": 759,
    "language": "TypeScript",
-   "stars_per_day": 342.3,
+   "stars_per_day": 276.5,
    "image": "https://opengraph.githubassets.com/1/antfu/img-auto-parallax",
+   "featured": false
+  },
+  {
+   "full_name": "finiteloop/truss",
+   "url": "https://github.com/finiteloop/truss",
+   "description": "Truss is a programming language designed for agent-written software",
+   "stars": 591,
+   "language": "Rust",
+   "stars_per_day": 206.3,
+   "image": "https://opengraph.githubassets.com/1/finiteloop/truss",
    "featured": false
   },
   {
    "full_name": "gokayfem/glsl-studies",
    "url": "https://github.com/gokayfem/glsl-studies",
    "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
-   "stars": 1053,
+   "stars": 1124,
    "language": "GLSL",
-   "stars_per_day": 235.0,
+   "stars_per_day": 197.5,
    "image": "https://opengraph.githubassets.com/1/gokayfem/glsl-studies",
-   "featured": false
-  },
-  {
-   "full_name": "DoubleGhosty/cool_fox",
-   "url": "https://github.com/DoubleGhosty/cool_fox",
-   "description": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
-   "stars": 1233,
-   "language": "Rust",
-   "stars_per_day": 224.2,
-   "image": "https://opengraph.githubassets.com/1/DoubleGhosty/cool_fox",
    "featured": false
   },
   {
    "full_name": "ZiZc3/VI-Patch",
    "url": "https://github.com/ZiZc3/VI-Patch",
    "description": "VI patches for PS5",
-   "stars": 1027,
+   "stars": 1112,
    "language": "C",
-   "stars_per_day": 216.0,
+   "stars_per_day": 186.4,
    "image": "https://opengraph.githubassets.com/1/ZiZc3/VI-Patch",
    "featured": false
   },
@@ -85,40 +85,40 @@
    "full_name": "eikkapine/jaxe",
    "url": "https://github.com/eikkapine/jaxe",
    "description": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
-   "stars": 876,
+   "stars": 1019,
    "language": "Rust",
-   "stars_per_day": 204.3,
+   "stars_per_day": 185.3,
    "image": "https://opengraph.githubassets.com/1/eikkapine/jaxe",
+   "featured": false
+  },
+  {
+   "full_name": "Futureppo/fuck_baidunetdisk",
+   "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+   "description": "去你妈的限速，百度网盘不限速下载！",
+   "stars": 464,
+   "language": "Go",
+   "stars_per_day": 179.6,
+   "image": "https://opengraph.githubassets.com/1/Futureppo/fuck_baidunetdisk",
+   "featured": false
+  },
+  {
+   "full_name": "3kh0/portal-2",
+   "url": "https://github.com/3kh0/portal-2",
+   "description": "The full source code for Portal 2, including some leftovers from Half-Life 2: Episode Three and other games from Source engine.",
+   "stars": 401,
+   "language": "C++",
+   "stars_per_day": 167.2,
+   "image": "https://opengraph.githubassets.com/1/3kh0/portal-2",
    "featured": false
   },
   {
    "full_name": "dazacode/vilauncher",
    "url": "https://github.com/dazacode/vilauncher",
    "description": "VILauncher: install, update and play community game projects. You bring your own game build.",
-   "stars": 903,
+   "stars": 926,
    "language": "Rust",
-   "stars_per_day": 187.5,
+   "stars_per_day": 153.6,
    "image": "https://opengraph.githubassets.com/1/dazacode/vilauncher",
-   "featured": false
-  },
-  {
-   "full_name": "baidu/Unlimited-SVG",
-   "url": "https://github.com/baidu/Unlimited-SVG",
-   "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
-   "stars": 1191,
-   "language": "Python",
-   "stars_per_day": 177.3,
-   "image": "https://opengraph.githubassets.com/1/baidu/Unlimited-SVG",
-   "featured": false
-  },
-  {
-   "full_name": "Root0ne/gguf-radar",
-   "url": "https://github.com/Root0ne/gguf-radar",
-   "description": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
-   "stars": 579,
-   "language": "Python",
-   "stars_per_day": 138.9,
-   "image": "https://opengraph.githubassets.com/1/Root0ne/gguf-radar",
    "featured": false
   }
  ]
