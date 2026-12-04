@@ -1,6 +1,21 @@
 {
  "days": [
   {
+   "date": "2026-12-04",
+   "count": 9,
+   "names": [
+    "microsoft/FreeHand",
+    "yjid/kensaku",
+    "ankurmans/vertov-screen-recorder",
+    "cutetailbud/ff-ruyijs",
+    "Renakoni/VoiceBag",
+    "aarush-io/melo",
+    "berkantay/gpucanvas",
+    "zeekk0/OpenAmika",
+    "agharsallah/esp-labs-web"
+   ]
+  },
+  {
    "date": "2026-12-03",
    "count": 9,
    "names": [
@@ -166,8 +181,8 @@
    ]
   }
  ],
- "total": 99,
- "updated": "2026-12-03T06:52+05:00",
+ "total": 108,
+ "updated": "2026-12-04T09:08+05:00",
  "categories": [
   {
    "id": "ai",
