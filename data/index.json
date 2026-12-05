@@ -1,6 +1,21 @@
 {
  "days": [
   {
+   "date": "2026-12-05",
+   "count": 9,
+   "names": [
+    "alesha-pro/llm.asm",
+    "sarvarbekabdupattoyev/dictator-win",
+    "seeARMS/keystone",
+    "xuliang2024/wechat-notify-agent",
+    "daveebbelaar/bama",
+    "burakgon/OpenScreens",
+    "matheusmongarde/pega-oferta",
+    "AlexSergey/fresher",
+    "7788dev/PandaTv"
+   ]
+  },
+  {
    "date": "2026-12-04",
    "count": 9,
    "names": [
@@ -181,8 +196,8 @@
    ]
   }
  ],
- "total": 108,
- "updated": "2026-12-04T09:08+05:00",
+ "total": 117,
+ "updated": "2026-12-05T16:47+05:00",
  "categories": [
   {
    "id": "ai",
