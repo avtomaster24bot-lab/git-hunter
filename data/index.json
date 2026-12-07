@@ -1,6 +1,21 @@
 {
  "days": [
   {
+   "date": "2026-12-07",
+   "count": 9,
+   "names": [
+    "HKUDS/Game-Anything",
+    "DrCintas/quantum-safe",
+    "theNetworkChuck/the-burrow",
+    "synvia-corp/Open-Higgsfield",
+    "IgorAherne/Spellcast3d",
+    "CybeDefend/cybedefend",
+    "yt1988/who-are-you",
+    "AFangTeam/PrintLab",
+    "declarative-dragging/dragology"
+   ]
+  },
+  {
    "date": "2026-12-06",
    "count": 9,
    "names": [
@@ -211,8 +226,8 @@
    ]
   }
  ],
- "total": 126,
- "updated": "2026-12-06T16:41+05:00",
+ "total": 135,
+ "updated": "2026-12-07T18:01+05:00",
  "categories": [
   {
    "id": "ai",

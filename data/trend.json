@@ -1,23 +1,33 @@
 {
- "updated": "2026-12-06T16:41+05:00",
+ "updated": "2026-12-07T18:01+05:00",
  "items": [
   {
    "full_name": "wrong-nebula/forma",
    "url": "https://github.com/wrong-nebula/forma",
    "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-   "stars": 10618,
+   "stars": 12192,
    "language": "Rust",
-   "stars_per_day": 2846.0,
+   "stars_per_day": 2547.0,
    "image": "https://opengraph.githubassets.com/1/wrong-nebula/forma",
+   "featured": true
+  },
+  {
+   "full_name": "HKUDS/Game-Anything",
+   "url": "https://github.com/HKUDS/Game-Anything",
+   "description": "Game-Anything: Play Games. Learn Anything",
+   "stars": 1697,
+   "language": "JavaScript",
+   "stars_per_day": 1279.8,
+   "image": "https://opengraph.githubassets.com/1/HKUDS/Game-Anything",
    "featured": true
   },
   {
    "full_name": "mxhm11cr/WSM",
    "url": "https://github.com/mxhm11cr/WSM",
    "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-   "stars": 4009,
+   "stars": 4791,
    "language": "C++",
-   "stars_per_day": 971.1,
+   "stars_per_day": 924.2,
    "image": "https://opengraph.githubassets.com/1/mxhm11cr/WSM",
    "featured": false
   },
@@ -25,39 +35,49 @@
    "full_name": "openai/mcpfs",
    "url": "https://github.com/openai/mcpfs",
    "description": "MCP Filesystem Tools",
-   "stars": 2172,
+   "stars": 2814,
    "language": "Rust",
-   "stars_per_day": 479.0,
+   "stars_per_day": 503.4,
    "image": "https://opengraph.githubassets.com/1/openai/mcpfs",
-   "featured": false
-  },
-  {
-   "full_name": "luka0x12/Lyra",
-   "url": "https://github.com/luka0x12/Lyra",
-   "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-   "stars": 1679,
-   "language": "Python",
-   "stars_per_day": 464.2,
-   "image": "https://opengraph.githubassets.com/1/luka0x12/Lyra",
    "featured": false
   },
   {
    "full_name": "google-deepmind/formal-papers",
    "url": "https://github.com/google-deepmind/formal-papers",
    "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
-   "stars": 563,
+   "stars": 1144,
    "language": "Lean",
-   "stars_per_day": 318.3,
+   "stars_per_day": 405.0,
    "image": "https://opengraph.githubassets.com/1/google-deepmind/formal-papers",
+   "featured": false
+  },
+  {
+   "full_name": "luka0x12/Lyra",
+   "url": "https://github.com/luka0x12/Lyra",
+   "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+   "stars": 1773,
+   "language": "Python",
+   "stars_per_day": 379.4,
+   "image": "https://opengraph.githubassets.com/1/luka0x12/Lyra",
+   "featured": false
+  },
+  {
+   "full_name": "xikhar/pixelcore",
+   "url": "https://github.com/xikhar/pixelcore",
+   "description": "An Agent Skill for making pixel art games and animations",
+   "stars": 1275,
+   "language": "JavaScript",
+   "stars_per_day": 363.6,
+   "image": "https://opengraph.githubassets.com/1/xikhar/pixelcore",
    "featured": false
   },
   {
    "full_name": "DimitriFourny/vibeOS",
    "url": "https://github.com/DimitriFourny/vibeOS",
    "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
-   "stars": 669,
+   "stars": 823,
    "language": "Rust",
-   "stars_per_day": 308.7,
+   "stars_per_day": 255.3,
    "image": "https://opengraph.githubassets.com/1/DimitriFourny/vibeOS",
    "featured": false
   },
@@ -65,60 +85,40 @@
    "full_name": "vercel-labs/tui",
    "url": "https://github.com/vercel-labs/tui",
    "description": "Fast terminal apps in TypeScript, compiled to native",
-   "stars": 419,
+   "stars": 568,
    "language": "TypeScript",
-   "stars_per_day": 294.7,
+   "stars_per_day": 229.3,
    "image": "https://opengraph.githubassets.com/1/vercel-labs/tui",
+   "featured": false
+  },
+  {
+   "full_name": "datawhalechina/how-agentic",
+   "url": "https://github.com/datawhalechina/how-agentic",
+   "description": "📚 《从零开始设计智能体》",
+   "stars": 704,
+   "language": "Python",
+   "stars_per_day": 228.3,
+   "image": "https://opengraph.githubassets.com/1/datawhalechina/how-agentic",
    "featured": false
   },
   {
    "full_name": "paipiange/uncensored-nsfw-ai-zh",
    "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
    "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-   "stars": 1276,
+   "stars": 1341,
    "language": "HTML",
-   "stars_per_day": 255.3,
+   "stars_per_day": 221.5,
    "image": "https://opengraph.githubassets.com/1/paipiange/uncensored-nsfw-ai-zh",
    "featured": false
   },
   {
-   "full_name": "sarvarbekabdupattoyev/dictator-win",
-   "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
-   "description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
-   "stars": 759,
-   "language": "Python",
-   "stars_per_day": 252.5,
-   "image": "https://opengraph.githubassets.com/1/sarvarbekabdupattoyev/dictator-win",
-   "featured": true
-  },
-  {
-   "full_name": "seeARMS/keystone",
-   "url": "https://github.com/seeARMS/keystone",
-   "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
-   "stars": 1132,
-   "language": "Python",
-   "stars_per_day": 242.5,
-   "image": "https://opengraph.githubassets.com/1/seeARMS/keystone",
-   "featured": true
-  },
-  {
-   "full_name": "xikhar/pixelcore",
-   "url": "https://github.com/xikhar/pixelcore",
-   "description": "An Agent Skill for making pixel art games and animations",
-   "stars": 561,
-   "language": "JavaScript",
-   "stars_per_day": 228.9,
-   "image": "https://opengraph.githubassets.com/1/xikhar/pixelcore",
-   "featured": false
-  },
-  {
-   "full_name": "Futureppo/fuck_baidunetdisk",
-   "url": "https://github.com/Futureppo/fuck_baidunetdisk",
-   "description": "去你妈的限速，百度网盘不限速下载！",
-   "stars": 1228,
-   "language": "Go",
-   "stars_per_day": 204.9,
-   "image": "https://opengraph.githubassets.com/1/Futureppo/fuck_baidunetdisk",
+   "full_name": "PIE-xu/WCDuoGlass",
+   "url": "https://github.com/PIE-xu/WCDuoGlass",
+   "description": "在非 iPhone Duo 的直板机上，用数据层方式打开微信 8.0.81 的液态玻璃（Liquid Glass）界面。",
+   "stars": 414,
+   "language": "Objective-C",
+   "stars_per_day": 219.8,
+   "image": "https://opengraph.githubassets.com/1/PIE-xu/WCDuoGlass",
    "featured": false
   }
  ]
