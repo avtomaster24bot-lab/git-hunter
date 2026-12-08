@@ -1,6 +1,21 @@
 {
  "days": [
   {
+   "date": "2026-12-08",
+   "count": 9,
+   "names": [
+    "wrong-nebula/sculta",
+    "EL4CTEO/rust-blender-mcp",
+    "LewisOrton/tailremote",
+    "Eas00000n/persona-loop",
+    "boracomet/go-anything",
+    "aliothman123/zadtop-api",
+    "Sxuan-Coder/open-apex-drama",
+    "lemomo-ai/lemo-animi",
+    "waw666waw666/RegisterHub"
+   ]
+  },
+  {
    "date": "2026-12-07",
    "count": 9,
    "names": [
@@ -226,8 +241,8 @@
    ]
   }
  ],
- "total": 135,
- "updated": "2026-12-07T18:01+05:00",
+ "total": 144,
+ "updated": "2026-12-08T19:16+05:00",
  "categories": [
   {
    "id": "ai",
