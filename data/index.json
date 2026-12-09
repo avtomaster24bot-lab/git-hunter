@@ -1,6 +1,21 @@
 {
  "days": [
   {
+   "date": "2026-12-09",
+   "count": 9,
+   "names": [
+    "erkamyaman/sleepytoken",
+    "Aditya1404Sal/wasmdroid",
+    "NVlabs/nanolize",
+    "mocasus/relay-hub",
+    "l0K1ngg/how-to-train-your-gpt-zh",
+    "AllenWalkerED/nier-reincarnation-pc",
+    "sahenjp/mekiki",
+    "yaojingang/GEOInflow",
+    "Microck/openvector"
+   ]
+  },
+  {
    "date": "2026-12-08",
    "count": 9,
    "names": [
@@ -241,8 +256,8 @@
    ]
   }
  ],
- "total": 144,
- "updated": "2026-12-08T19:16+05:00",
+ "total": 153,
+ "updated": "2026-12-09T21:15+05:00",
  "categories": [
   {
    "id": "ai",

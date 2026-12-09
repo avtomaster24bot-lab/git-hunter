@@ -1,43 +1,33 @@
 {
- "updated": "2026-12-08T19:16+05:00",
+ "updated": "2026-12-09T21:15+05:00",
  "items": [
   {
-   "full_name": "wrong-nebula/sculta",
-   "url": "https://github.com/wrong-nebula/sculta",
-   "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-   "stars": 13523,
-   "language": "Rust",
-   "stars_per_day": 2316.3,
-   "image": "https://opengraph.githubassets.com/1/wrong-nebula/sculta",
-   "featured": true
+   "full_name": "RitOnchain/awesome-claude-trading",
+   "url": "https://github.com/RitOnchain/awesome-claude-trading",
+   "description": "Curated list of awesome Claude trading resources.",
+   "stars": 2956,
+   "language": "Python",
+   "stars_per_day": 2415.3,
+   "image": "https://opengraph.githubassets.com/1/RitOnchain/awesome-claude-trading",
+   "featured": false
   },
   {
    "full_name": "HKUDS/Game-Anything",
    "url": "https://github.com/HKUDS/Game-Anything",
    "description": "Game-Anything: Play Games. Learn Anything",
-   "stars": 3308,
+   "stars": 4291,
    "language": "JavaScript",
-   "stars_per_day": 1391.4,
+   "stars_per_day": 1240.1,
    "image": "https://opengraph.githubassets.com/1/HKUDS/Game-Anything",
    "featured": true
-  },
-  {
-   "full_name": "mxhm11cr/WSM",
-   "url": "https://github.com/mxhm11cr/WSM",
-   "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-   "stars": 5541,
-   "language": "C++",
-   "stars_per_day": 888.6,
-   "image": "https://opengraph.githubassets.com/1/mxhm11cr/WSM",
-   "featured": false
   },
   {
    "full_name": "sai2fast/zword",
    "url": "https://github.com/sai2fast/zword",
    "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-   "stars": 920,
+   "stars": 1720,
    "language": "Rust",
-   "stars_per_day": 705.4,
+   "stars_per_day": 720.6,
    "image": "https://opengraph.githubassets.com/1/sai2fast/zword",
    "featured": false
   },
@@ -45,79 +35,89 @@
    "full_name": "shengshu-ai/Vidu-S3",
    "url": "https://github.com/shengshu-ai/Vidu-S3",
    "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
-   "stars": 676,
+   "stars": 1083,
    "language": "Python",
-   "stars_per_day": 634.4,
+   "stars_per_day": 504.2,
    "image": "https://opengraph.githubassets.com/1/shengshu-ai/Vidu-S3",
-   "featured": false
-  },
-  {
-   "full_name": "xikhar/pixelcore",
-   "url": "https://github.com/xikhar/pixelcore",
-   "description": "An Agent Skill for making pixel art games and animations",
-   "stars": 1807,
-   "language": "JavaScript",
-   "stars_per_day": 396.4,
-   "image": "https://opengraph.githubassets.com/1/xikhar/pixelcore",
-   "featured": false
-  },
-  {
-   "full_name": "google-deepmind/formal-papers",
-   "url": "https://github.com/google-deepmind/formal-papers",
-   "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
-   "stars": 1367,
-   "language": "Lean",
-   "stars_per_day": 352.7,
-   "image": "https://opengraph.githubassets.com/1/google-deepmind/formal-papers",
-   "featured": false
-  },
-  {
-   "full_name": "luka0x12/Lyra",
-   "url": "https://github.com/luka0x12/Lyra",
-   "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-   "stars": 1859,
-   "language": "Python",
-   "stars_per_day": 324.7,
-   "image": "https://opengraph.githubassets.com/1/luka0x12/Lyra",
    "featured": false
   },
   {
    "full_name": "QwinkleTee/fastsh",
    "url": "https://github.com/QwinkleTee/fastsh",
    "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-   "stars": 615,
+   "stars": 1364,
    "language": "Rust",
-   "stars_per_day": 283.8,
+   "stars_per_day": 419.7,
    "image": "https://opengraph.githubassets.com/1/QwinkleTee/fastsh",
+   "featured": false
+  },
+  {
+   "full_name": "xikhar/pixelcore",
+   "url": "https://github.com/xikhar/pixelcore",
+   "description": "An Agent Skill for making pixel art games and animations",
+   "stars": 2203,
+   "language": "JavaScript",
+   "stars_per_day": 390.6,
+   "image": "https://opengraph.githubassets.com/1/xikhar/pixelcore",
+   "featured": false
+  },
+  {
+   "full_name": "erkamyaman/sleepytoken",
+   "url": "https://github.com/erkamyaman/sleepytoken",
+   "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+   "stars": 444,
+   "language": "Rust",
+   "stars_per_day": 365.9,
+   "image": "https://opengraph.githubassets.com/1/erkamyaman/sleepytoken",
+   "featured": true
+  },
+  {
+   "full_name": "DominikScholz/walzer",
+   "url": "https://github.com/DominikScholz/walzer",
+   "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
+   "stars": 600,
+   "language": "TypeScript",
+   "stars_per_day": 348.1,
+   "image": "https://opengraph.githubassets.com/1/DominikScholz/walzer",
+   "featured": false
+  },
+  {
+   "full_name": "google-deepmind/formal-papers",
+   "url": "https://github.com/google-deepmind/formal-papers",
+   "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+   "stars": 1441,
+   "language": "Lean",
+   "stars_per_day": 290.6,
+   "image": "https://opengraph.githubassets.com/1/google-deepmind/formal-papers",
    "featured": false
   },
   {
    "full_name": "datawhalechina/how-agentic",
    "url": "https://github.com/datawhalechina/how-agentic",
    "description": "📚 《从零开始设计智能体》",
-   "stars": 1134,
+   "stars": 1329,
    "language": "Python",
-   "stars_per_day": 274.2,
+   "stars_per_day": 254.7,
    "image": "https://opengraph.githubassets.com/1/datawhalechina/how-agentic",
    "featured": false
   },
   {
-   "full_name": "DimitriFourny/vibeOS",
-   "url": "https://github.com/DimitriFourny/vibeOS",
-   "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
-   "stars": 890,
-   "language": "Rust",
-   "stars_per_day": 208.2,
-   "image": "https://opengraph.githubassets.com/1/DimitriFourny/vibeOS",
-   "featured": false
+   "full_name": "Aditya1404Sal/wasmdroid",
+   "url": "https://github.com/Aditya1404Sal/wasmdroid",
+   "description": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
+   "stars": 829,
+   "language": "JavaScript",
+   "stars_per_day": 242.7,
+   "image": "https://opengraph.githubassets.com/1/Aditya1404Sal/wasmdroid",
+   "featured": true
   },
   {
    "full_name": "EL4CTEO/rust-blender-mcp",
    "url": "https://github.com/EL4CTEO/rust-blender-mcp",
    "description": "Blender MCP, in Rust. 20x faster tool calls.",
-   "stars": 925,
+   "stars": 1119,
    "language": "Rust",
-   "stars_per_day": 193.5,
+   "stars_per_day": 190.9,
    "image": "https://opengraph.githubassets.com/1/EL4CTEO/rust-blender-mcp",
    "featured": true
   }
