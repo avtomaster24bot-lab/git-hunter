@@ -1,6 +1,21 @@
 {
  "days": [
   {
+   "date": "2026-12-10",
+   "count": 9,
+   "names": [
+    "tiann/iDroid",
+    "Misakago/langcore-live2d-studio",
+    "agnogad/ohmyrust",
+    "mingzi206-gh/GemBridge",
+    "matheusmongarde/rito",
+    "quensol/MaaDeltaForce",
+    "TIGER-AI-Lab/WebsiteBench",
+    "jackwener/DSH-Android",
+    "Taocrypt/MicMask"
+   ]
+  },
+  {
    "date": "2026-12-09",
    "count": 9,
    "names": [
@@ -256,8 +271,8 @@
    ]
   }
  ],
- "total": 153,
- "updated": "2026-12-09T21:15+05:00",
+ "total": 162,
+ "updated": "2026-12-10T23:04+05:00",
  "categories": [
   {
    "id": "ai",
