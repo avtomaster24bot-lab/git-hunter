@@ -1,6 +1,21 @@
 {
  "days": [
   {
+   "date": "2026-12-12",
+   "count": 9,
+   "names": [
+    "warpdotdev/open-factory-spec",
+    "AdityaKodez/winkfold",
+    "githubnext/projections",
+    "phuryn/product-engineering",
+    "ShinMegamiBoson/lookatmyquant",
+    "therandomsecurityguy/aperture",
+    "MiniMax-AI/MiniMax-H3-Image",
+    "ydj515/ui-pattern-atlas",
+    "faizwashere/ScanDot"
+   ]
+  },
+  {
    "date": "2026-12-10",
    "count": 9,
    "names": [
@@ -271,8 +286,8 @@
    ]
   }
  ],
- "total": 162,
- "updated": "2026-12-10T23:04+05:00",
+ "total": 171,
+ "updated": "2026-12-12T00:19+05:00",
  "categories": [
   {
    "id": "ai",

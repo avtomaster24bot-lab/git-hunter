@@ -1,53 +1,73 @@
 {
- "updated": "2026-12-10T23:04+05:00",
+ "updated": "2026-12-12T00:19+05:00",
  "items": [
   {
    "full_name": "tiann/iDroid",
    "url": "https://github.com/tiann/iDroid",
    "description": "Open an app. You're in iOS.",
-   "stars": 4272,
+   "stars": 7713,
    "language": "C++",
-   "stars_per_day": 3512.2,
+   "stars_per_day": 3400.0,
    "image": "https://opengraph.githubassets.com/1/tiann/iDroid",
    "featured": true
+  },
+  {
+   "full_name": "RitOnchain/awesome-free-ai-apis",
+   "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+   "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+   "stars": 1782,
+   "language": "Python",
+   "stars_per_day": 1529.0,
+   "image": "https://opengraph.githubassets.com/1/RitOnchain/awesome-free-ai-apis",
+   "featured": false
+  },
+  {
+   "full_name": "anomalyco/tear",
+   "url": "https://github.com/anomalyco/tear",
+   "description": "Deterministic simulation and model-based testing. Verify your code.",
+   "stars": 1430,
+   "language": "TypeScript",
+   "stars_per_day": 1326.8,
+   "image": "https://opengraph.githubassets.com/1/anomalyco/tear",
+   "featured": false
   },
   {
    "full_name": "RitOnchain/awesome-claude-trading",
    "url": "https://github.com/RitOnchain/awesome-claude-trading",
    "description": "Curated list of awesome Claude trading resources.",
-   "stars": 4164,
+   "stars": 4333,
    "language": "Python",
-   "stars_per_day": 1810.6,
+   "stars_per_day": 1292.7,
    "image": "https://opengraph.githubassets.com/1/RitOnchain/awesome-claude-trading",
    "featured": false
-  },
-  {
-   "full_name": "HKUDS/Game-Anything",
-   "url": "https://github.com/HKUDS/Game-Anything",
-   "description": "Game-Anything: Play Games. Learn Anything",
-   "stars": 5697,
-   "language": "JavaScript",
-   "stars_per_day": 1255.9,
-   "image": "https://opengraph.githubassets.com/1/HKUDS/Game-Anything",
-   "featured": true
   },
   {
    "full_name": "Misakago/langcore-live2d-studio",
    "url": "https://github.com/Misakago/langcore-live2d-studio",
    "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-   "stars": 1462,
+   "stars": 2572,
    "language": "TypeScript",
-   "stars_per_day": 1178.0,
+   "stars_per_day": 1121.6,
    "image": "https://opengraph.githubassets.com/1/Misakago/langcore-live2d-studio",
+   "featured": true
+  },
+  {
+   "full_name": "HKUDS/Game-Anything",
+   "url": "https://github.com/HKUDS/Game-Anything",
+   "description": "Game-Anything: Play Games. Learn Anything",
+   "stars": 6191,
+   "language": "JavaScript",
+   "stars_per_day": 1107.9,
+   "image": "https://opengraph.githubassets.com/1/HKUDS/Game-Anything",
    "featured": true
   },
   {
    "full_name": "facebookresearch/universal-brain",
    "url": "https://github.com/facebookresearch/universal-brain",
    "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
-   "stars": 1026,
+   "stars": 1348,
    "language": "Jupyter Notebook",
-   "stars_per_day": 751.2,
+   "stars_per_day": 557.5,
    "image": "https://opengraph.githubassets.com/1/facebookresearch/universal-brain",
    "featured": false
   },
@@ -55,19 +75,39 @@
    "full_name": "sai2fast/zword",
    "url": "https://github.com/sai2fast/zword",
    "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-   "stars": 2066,
+   "stars": 2483,
    "language": "Rust",
-   "stars_per_day": 596.6,
+   "stars_per_day": 549.9,
    "image": "https://opengraph.githubassets.com/1/sai2fast/zword",
+   "featured": false
+  },
+  {
+   "full_name": "anshpay/simbox",
+   "url": "https://github.com/anshpay/simbox",
+   "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+   "stars": 1787,
+   "language": "Python",
+   "stars_per_day": 539.4,
+   "image": "https://opengraph.githubassets.com/1/anshpay/simbox",
+   "featured": false
+  },
+  {
+   "full_name": "maobao-ai/banana3-25d-parallax",
+   "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+   "description": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+   "stars": 864,
+   "language": "Python",
+   "stars_per_day": 408.1,
+   "image": "https://opengraph.githubassets.com/1/maobao-ai/banana3-25d-parallax",
    "featured": false
   },
   {
    "full_name": "QwinkleTee/fastsh",
    "url": "https://github.com/QwinkleTee/fastsh",
    "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-   "stars": 1834,
+   "stars": 1978,
    "language": "Rust",
-   "stars_per_day": 424.0,
+   "stars_per_day": 367.8,
    "image": "https://opengraph.githubassets.com/1/QwinkleTee/fastsh",
    "featured": false
   },
@@ -75,50 +115,10 @@
    "full_name": "shengshu-ai/Vidu-S3",
    "url": "https://github.com/shengshu-ai/Vidu-S3",
    "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
-   "stars": 1207,
+   "stars": 1405,
    "language": "Python",
-   "stars_per_day": 374.4,
+   "stars_per_day": 328.6,
    "image": "https://opengraph.githubassets.com/1/shengshu-ai/Vidu-S3",
-   "featured": false
-  },
-  {
-   "full_name": "xikhar/pixelcore",
-   "url": "https://github.com/xikhar/pixelcore",
-   "description": "An Agent Skill for making pixel art games and animations",
-   "stars": 2381,
-   "language": "JavaScript",
-   "stars_per_day": 354.5,
-   "image": "https://opengraph.githubassets.com/1/xikhar/pixelcore",
-   "featured": false
-  },
-  {
-   "full_name": "erkamyaman/sleepytoken",
-   "url": "https://github.com/erkamyaman/sleepytoken",
-   "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-   "stars": 695,
-   "language": "Rust",
-   "stars_per_day": 303.6,
-   "image": "https://opengraph.githubassets.com/1/erkamyaman/sleepytoken",
-   "featured": true
-  },
-  {
-   "full_name": "weightspacelabs/theta",
-   "url": "https://github.com/weightspacelabs/theta",
-   "description": "Theta - a foundation model of neural networks",
-   "stars": 588,
-   "language": "Python",
-   "stars_per_day": 261.0,
-   "image": "https://opengraph.githubassets.com/1/weightspacelabs/theta",
-   "featured": false
-  },
-  {
-   "full_name": "google-deepmind/formal-papers",
-   "url": "https://github.com/google-deepmind/formal-papers",
-   "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
-   "stars": 1504,
-   "language": "Lean",
-   "stars_per_day": 249.2,
-   "image": "https://opengraph.githubassets.com/1/google-deepmind/formal-papers",
    "featured": false
   }
  ]
