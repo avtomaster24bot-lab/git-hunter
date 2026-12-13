@@ -1,6 +1,21 @@
 {
  "days": [
   {
+   "date": "2026-12-13",
+   "count": 9,
+   "names": [
+    "anomalyco/blood",
+    "ShintoKosei/Opusetta",
+    "nyosegawa/irodori-cpu",
+    "marselnenaj/tachyon",
+    "ThinkOffApp/tensorfold-iphone",
+    "lumtekvn/lumreels",
+    "sherwinvishesh/Intelligent-Model-Router",
+    "STARMEXXX/noleash",
+    "boraiks/circuitplan.com"
+   ]
+  },
+  {
    "date": "2026-12-12",
    "count": 9,
    "names": [
@@ -286,8 +301,8 @@
    ]
   }
  ],
- "total": 171,
- "updated": "2026-12-12T00:19+05:00",
+ "total": 180,
+ "updated": "2026-12-13T22:19+05:00",
  "categories": [
   {
    "id": "ai",
