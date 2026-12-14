@@ -1,23 +1,43 @@
 {
- "updated": "2026-12-13T22:19+05:00",
+ "updated": "2026-12-14T23:52+05:00",
  "items": [
   {
    "full_name": "tiann/iDroid",
    "url": "https://github.com/tiann/iDroid",
    "description": "Open an app. You're in iOS.",
-   "stars": 11254,
+   "stars": 12832,
    "language": "C++",
-   "stars_per_day": 2689.1,
+   "stars_per_day": 2444.2,
    "image": "https://opengraph.githubassets.com/1/tiann/iDroid",
    "featured": true
+  },
+  {
+   "full_name": "philschmidd/veyra-wallet",
+   "url": "https://github.com/philschmidd/veyra-wallet",
+   "description": "Veyra — A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signatures, AES-256 encryption, and a privacy-focused architecture.",
+   "stars": 1092,
+   "language": "TypeScript",
+   "stars_per_day": 1092.0,
+   "image": "https://opengraph.githubassets.com/1/philschmidd/veyra-wallet",
+   "featured": false
+  },
+  {
+   "full_name": "RitOnchain/awesome-claude-trading",
+   "url": "https://github.com/RitOnchain/awesome-claude-trading",
+   "description": "Curated list of awesome Claude trading resources.",
+   "stars": 4567,
+   "language": "Python",
+   "stars_per_day": 721.1,
+   "image": "https://opengraph.githubassets.com/1/RitOnchain/awesome-claude-trading",
+   "featured": false
   },
   {
    "full_name": "RitOnchain/awesome-free-ai-apis",
    "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
    "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-   "stars": 2701,
+   "stars": 2827,
    "language": "Python",
-   "stars_per_day": 876.4,
+   "stars_per_day": 681.7,
    "image": "https://opengraph.githubassets.com/1/RitOnchain/awesome-free-ai-apis",
    "featured": false
   },
@@ -25,101 +45,81 @@
    "full_name": "anomalyco/blood",
    "url": "https://github.com/anomalyco/blood",
    "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-   "stars": 1430,
+   "stars": 1801,
    "language": null,
-   "stars_per_day": 860.7,
+   "stars_per_day": 660.6,
    "image": "https://opengraph.githubassets.com/1/anomalyco/blood",
-   "featured": true
-  },
-  {
-   "full_name": "RitOnchain/awesome-claude-trading",
-   "url": "https://github.com/RitOnchain/awesome-claude-trading",
-   "description": "Curated list of awesome Claude trading resources.",
-   "stars": 4499,
-   "language": "Python",
-   "stars_per_day": 853.9,
-   "image": "https://opengraph.githubassets.com/1/RitOnchain/awesome-claude-trading",
-   "featured": false
-  },
-  {
-   "full_name": "Misakago/langcore-live2d-studio",
-   "url": "https://github.com/Misakago/langcore-live2d-studio",
-   "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-   "stars": 3056,
-   "language": "TypeScript",
-   "stars_per_day": 725.9,
-   "image": "https://opengraph.githubassets.com/1/Misakago/langcore-live2d-studio",
    "featured": true
   },
   {
    "full_name": "ACE-Music/ACE-Music-V1-Flash",
    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
    "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-   "stars": 1841,
+   "stars": 2353,
    "language": "Python",
-   "stars_per_day": 724.8,
+   "stars_per_day": 652.7,
    "image": "https://opengraph.githubassets.com/1/ACE-Music/ACE-Music-V1-Flash",
    "featured": false
+  },
+  {
+   "full_name": "Misakago/langcore-live2d-studio",
+   "url": "https://github.com/Misakago/langcore-live2d-studio",
+   "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+   "stars": 3282,
+   "language": "TypeScript",
+   "stars_per_day": 622.2,
+   "image": "https://opengraph.githubassets.com/1/Misakago/langcore-live2d-studio",
+   "featured": true
   },
   {
    "full_name": "anshpay/simbox",
    "url": "https://github.com/anshpay/simbox",
    "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
-   "stars": 3085,
+   "stars": 3319,
    "language": "Python",
-   "stars_per_day": 590.0,
+   "stars_per_day": 527.3,
    "image": "https://opengraph.githubassets.com/1/anshpay/simbox",
-   "featured": false
-  },
-  {
-   "full_name": "anomalyco/tear",
-   "url": "https://github.com/anomalyco/tear",
-   "description": "Deterministic simulation and model-based testing. Verify your code.",
-   "stars": 1722,
-   "language": "TypeScript",
-   "stars_per_day": 575.1,
-   "image": "https://opengraph.githubassets.com/1/anomalyco/tear",
    "featured": false
   },
   {
    "full_name": "petergpt/cpp-3d-styles",
    "url": "https://github.com/petergpt/cpp-3d-styles",
    "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-   "stars": 1079,
+   "stars": 1618,
    "language": "C++",
-   "stars_per_day": 530.7,
+   "stars_per_day": 522.3,
    "image": "https://opengraph.githubassets.com/1/petergpt/cpp-3d-styles",
+   "featured": false
+  },
+  {
+   "full_name": "anomalyco/tear",
+   "url": "https://github.com/anomalyco/tear",
+   "description": "Deterministic simulation and model-based testing. Verify your code.",
+   "stars": 1781,
+   "language": "TypeScript",
+   "stars_per_day": 438.7,
+   "image": "https://opengraph.githubassets.com/1/anomalyco/tear",
    "featured": false
   },
   {
    "full_name": "huami1314/Facet",
    "url": "https://github.com/huami1314/Facet",
    "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
-   "stars": 641,
+   "stars": 874,
    "language": "Swift",
-   "stars_per_day": 518.2,
+   "stars_per_day": 379.7,
    "image": "https://opengraph.githubassets.com/1/huami1314/Facet",
    "featured": false
   },
   {
-   "full_name": "sai2fast/zword",
-   "url": "https://github.com/sai2fast/zword",
-   "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-   "stars": 2748,
-   "language": "Rust",
-   "stars_per_day": 427.3,
-   "image": "https://opengraph.githubassets.com/1/sai2fast/zword",
+   "full_name": "cayden970207/nb3-pixel-character-craft",
+   "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+   "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+   "stars": 597,
+   "language": "Python",
+   "stars_per_day": 359.4,
+   "image": "https://opengraph.githubassets.com/1/cayden970207/nb3-pixel-character-craft",
    "featured": false
-  },
-  {
-   "full_name": "ShintoKosei/Opusetta",
-   "url": "https://github.com/ShintoKosei/Opusetta",
-   "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
-   "stars": 740,
-   "language": "Kotlin",
-   "stars_per_day": 418.6,
-   "image": "https://opengraph.githubassets.com/1/ShintoKosei/Opusetta",
-   "featured": true
   }
  ]
 }

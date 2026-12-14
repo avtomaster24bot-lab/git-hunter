@@ -1,6 +1,21 @@
 {
  "days": [
   {
+   "date": "2026-12-14",
+   "count": 9,
+   "names": [
+    "komako-workshop/stringers",
+    "allswebtech/hoprig",
+    "Seren0721/Biaz",
+    "logitcai/tinybrain",
+    "Gentleman-Programming/gentle-shell-gpui",
+    "kbykb/CupO-X",
+    "lengsukq/OpalDesk",
+    "cloveric/tarobird",
+    "codeWithNitish01/OpenUltron"
+   ]
+  },
+  {
    "date": "2026-12-13",
    "count": 9,
    "names": [
@@ -301,8 +316,8 @@
    ]
   }
  ],
- "total": 180,
- "updated": "2026-12-13T22:19+05:00",
+ "total": 189,
+ "updated": "2026-12-14T23:52+05:00",
  "categories": [
   {
    "id": "ai",
