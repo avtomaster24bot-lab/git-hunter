@@ -1,6 +1,21 @@
 {
  "days": [
   {
+   "date": "2026-12-16",
+   "count": 9,
+   "names": [
+    "walidboulanouar/freefall",
+    "ds-kimi/keytremor",
+    "gogoymh/ontology-anything",
+    "JJordan0C/owlr-ai",
+    "dimzfrantic/Tele2Drive",
+    "123huaiyy/LiveContainer-Ultimate",
+    "jackson-cmd/claude-multi-desktop",
+    "arikw/wrappli",
+    "TixXin/Fuyu"
+   ]
+  },
+  {
    "date": "2026-12-14",
    "count": 9,
    "names": [
@@ -316,8 +331,8 @@
    ]
   }
  ],
- "total": 189,
- "updated": "2026-12-14T23:52+05:00",
+ "total": 198,
+ "updated": "2026-12-16T04:02+05:00",
  "categories": [
   {
    "id": "ai",
@@ -376,8 +391,8 @@
   }
  ],
  "last_stats": {
-  "ai": 9,
-  "fallback": 0,
+  "ai": 0,
+  "fallback": 9,
   "audio": 9
  }
 }
