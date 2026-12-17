@@ -1,6 +1,21 @@
 {
  "days": [
   {
+   "date": "2026-12-17",
+   "count": 9,
+   "names": [
+    "naklecha/caramel-2",
+    "future-agi/omega",
+    "wesbos/freshbos",
+    "ZSeven-W/craft-flow",
+    "HyunSeob/droidpod",
+    "Gradiated/grad",
+    "AFangTeam/TriBody-Agents",
+    "StanislavV01/pdfctx",
+    "ethanplusai/resonance"
+   ]
+  },
+  {
    "date": "2026-12-16",
    "count": 9,
    "names": [
@@ -331,8 +346,8 @@
    ]
   }
  ],
- "total": 198,
- "updated": "2026-12-16T04:02+05:00",
+ "total": 207,
+ "updated": "2026-12-17T14:37+05:00",
  "categories": [
   {
    "id": "ai",
