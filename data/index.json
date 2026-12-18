@@ -1,6 +1,21 @@
 {
  "days": [
   {
+   "date": "2026-12-18",
+   "count": 9,
+   "names": [
+    "nexu-io/opentv",
+    "xuliang2024/lowb",
+    "Exploit-Garbage/Plumb",
+    "O2eg/prompt-and-agent-engineering",
+    "danielwh2/ply2d",
+    "jidouqie/goldcage",
+    "SakanaAI/SakanaCode",
+    "priyankavergadia/fde-cookbook",
+    "yanstd888/awesome-free-ai"
+   ]
+  },
+  {
    "date": "2026-12-17",
    "count": 9,
    "names": [
@@ -346,8 +361,8 @@
    ]
   }
  ],
- "total": 207,
- "updated": "2026-12-17T14:37+05:00",
+ "total": 216,
+ "updated": "2026-12-18T14:31+05:00",
  "categories": [
   {
    "id": "ai",
