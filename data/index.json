@@ -1,6 +1,21 @@
 {
  "days": [
   {
+   "date": "2026-12-20",
+   "count": 9,
+   "names": [
+    "Bndrwe/bob",
+    "RitOnchain/opentick",
+    "kdrcoding/bmw-headunit-carplay",
+    "stencil-hq/tern",
+    "joshkim456/visi",
+    "NVIDIA/AutoFA",
+    "0xSero/anthropic-gdpr-toolkit",
+    "Correr-Zhou/code2image-master",
+    "Fanqi89/dsh-craft-anything"
+   ]
+  },
+  {
    "date": "2026-12-19",
    "count": 9,
    "names": [
@@ -376,8 +391,8 @@
    ]
   }
  ],
- "total": 225,
- "updated": "2026-12-19T14:22+05:00",
+ "total": 234,
+ "updated": "2026-12-20T14:21+05:00",
  "categories": [
   {
    "id": "ai",
