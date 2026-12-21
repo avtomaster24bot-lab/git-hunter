@@ -1,6 +1,21 @@
 {
  "days": [
   {
+   "date": "2026-12-21",
+   "count": 9,
+   "names": [
+    "Sudhendra/pretrain-index",
+    "binkljinokef/tesla-stock",
+    "joranemla/tradingview",
+    "zhu-j-faceonlive/Chotu-TTS",
+    "AlibabaResearch/SparkDiffusion",
+    "huifer/affiliate-to-cross-border-ecommerce",
+    "Bai-2008/Hassle-Kam-CN",
+    "bharinosha/stock-market",
+    "yyexee/nasdaq"
+   ]
+  },
+  {
    "date": "2026-12-20",
    "count": 9,
    "names": [
@@ -391,8 +406,8 @@
    ]
   }
  ],
- "total": 234,
- "updated": "2026-12-20T14:21+05:00",
+ "total": 243,
+ "updated": "2026-12-21T15:29+05:00",
  "categories": [
   {
    "id": "ai",
