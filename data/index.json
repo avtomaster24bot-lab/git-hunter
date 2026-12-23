@@ -1,6 +1,21 @@
 {
  "days": [
   {
+   "date": "2026-12-23",
+   "count": 9,
+   "names": [
+    "nyosegawa/muse-talk",
+    "vunokfertoas/artex",
+    "Mikasa-san/Samae",
+    "LarryWg/freedive",
+    "Mars-CRM-Agent/OpenSkydive",
+    "wzc520pyfm/open-intelligent-ui",
+    "Joker-x-dev/DeftHand",
+    "pepedd864/open-remote",
+    "SpolzerMod/yamusic-rs"
+   ]
+  },
+  {
    "date": "2026-12-22",
    "count": 9,
    "names": [
@@ -421,8 +436,8 @@
    ]
   }
  ],
- "total": 252,
- "updated": "2026-12-22T15:13+05:00",
+ "total": 261,
+ "updated": "2026-12-23T14:55+05:00",
  "categories": [
   {
    "id": "ai",
@@ -481,8 +496,8 @@
   }
  ],
  "last_stats": {
-  "ai": 0,
-  "fallback": 9,
+  "ai": 9,
+  "fallback": 0,
   "audio": 9
  }
 }
