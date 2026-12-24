@@ -1,6 +1,21 @@
 {
  "days": [
   {
+   "date": "2026-12-24",
+   "count": 9,
+   "names": [
+    "khang99kl/ai-pentest",
+    "thom-heinrich/piratecontextprotocol",
+    "modelgo/dsh-modelgo-provider",
+    "dommett/bmw-cic-carplay",
+    "AFK-in-RL/yamabiko",
+    "Link2theWorld/Myntra",
+    "OneBoxCream/DyLoMo-DiT",
+    "bonfiglioalessio/openLauncher",
+    "zou172866/Antigravity-agy-dart"
+   ]
+  },
+  {
    "date": "2026-12-23",
    "count": 9,
    "names": [
@@ -436,8 +451,8 @@
    ]
   }
  ],
- "total": 261,
- "updated": "2026-12-23T14:55+05:00",
+ "total": 270,
+ "updated": "2026-12-24T15:10+05:00",
  "categories": [
   {
    "id": "ai",
