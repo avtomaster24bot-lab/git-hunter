@@ -1,6 +1,21 @@
 {
  "days": [
   {
+   "date": "2026-12-25",
+   "count": 9,
+   "names": [
+    "imetn/homelab-os",
+    "binkljinokef/strix",
+    "zeeekh35k/firecrawl",
+    "bharinosha/espectre",
+    "joranemla/reverse-api-engineer",
+    "bharinosha/gnm",
+    "ssesweb/local-mcp",
+    "QazSmartVision-AI/FaceSDK-Android-iOS",
+    "sunweike/VisionMPV"
+   ]
+  },
+  {
    "date": "2026-12-24",
    "count": 9,
    "names": [
@@ -451,8 +466,8 @@
    ]
   }
  ],
- "total": 270,
- "updated": "2026-12-24T15:10+05:00",
+ "total": 279,
+ "updated": "2026-12-25T15:14+05:00",
  "categories": [
   {
    "id": "ai",
