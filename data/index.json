@@ -1,6 +1,21 @@
 {
  "days": [
   {
+   "date": "2026-12-26",
+   "count": 9,
+   "names": [
+    "context-dot-dev/blood-browser",
+    "Abomination81/magic-scraper",
+    "pingdotgg/t3os",
+    "nitheeshdr/getfoss",
+    "sthamann/awesome-open-commerce",
+    "abdelrahmanwesamgad/agentaudit",
+    "hridaya423/kelvin",
+    "hawerjamon/ai-character",
+    "TargetZero1/paperbat"
+   ]
+  },
+  {
    "date": "2026-12-25",
    "count": 9,
    "names": [
@@ -466,8 +481,8 @@
    ]
   }
  ],
- "total": 279,
- "updated": "2026-12-25T15:14+05:00",
+ "total": 288,
+ "updated": "2026-12-26T14:46+05:00",
  "categories": [
   {
    "id": "ai",
