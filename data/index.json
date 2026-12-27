@@ -1,6 +1,21 @@
 {
  "days": [
   {
+   "date": "2026-12-27",
+   "count": 9,
+   "names": [
+    "everettjf/PocketNT",
+    "lukaizj/prompt-gallery",
+    "Piwqust/BoltTorrent",
+    "KrisWuli006/k-graph-saas",
+    "Hash-7777/Opus-5.6_blender_motion_graphics_skill",
+    "nicholaslocascio/glassvoice",
+    "zarockfat/zhanggungun-ai-course",
+    "businiaoyo/paperfly-stage",
+    "chenchaoge/myvoice"
+   ]
+  },
+  {
    "date": "2026-12-26",
    "count": 9,
    "names": [
@@ -481,8 +496,8 @@
    ]
   }
  ],
- "total": 288,
- "updated": "2026-12-26T14:46+05:00",
+ "total": 297,
+ "updated": "2026-12-27T15:10+05:00",
  "categories": [
   {
    "id": "ai",
