@@ -1,6 +1,21 @@
 {
  "days": [
   {
+   "date": "2026-12-28",
+   "count": 9,
+   "names": [
+    "erfanzar/inferrax",
+    "sherwinvishesh/bungee",
+    "hawerjamon/claude-prompts",
+    "QazSmartVision-AI/PalmSDK-Android-iOS",
+    "Hajimi0721owo/HachiMic",
+    "meowsora/bloub",
+    "WinkLore/cartoon-shorts-kit",
+    "blackshrub/myPresenter",
+    "TalyxTerminal/TalyxTerminal"
+   ]
+  },
+  {
    "date": "2026-12-27",
    "count": 9,
    "names": [
@@ -496,8 +511,8 @@
    ]
   }
  ],
- "total": 297,
- "updated": "2026-12-27T15:10+05:00",
+ "total": 306,
+ "updated": "2026-12-28T16:10+05:00",
  "categories": [
   {
    "id": "ai",
