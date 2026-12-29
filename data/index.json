@@ -1,6 +1,21 @@
 {
  "days": [
   {
+   "date": "2026-12-29",
+   "count": 9,
+   "names": [
+    "zhinea/tinydroid",
+    "andrew-babo/gflow4ai",
+    "zeeekh35k/deepseek-pojia",
+    "KrisWuli006/ecommerce-product-image-skill",
+    "realchendahuang/tonenote",
+    "Azzurriii/egron",
+    "hongfaqiu/rokbot",
+    "ludwig-v/open-my-nac",
+    "flymuxdotdev/suno2api-go"
+   ]
+  },
+  {
    "date": "2026-12-28",
    "count": 9,
    "names": [
@@ -511,8 +526,8 @@
    ]
   }
  ],
- "total": 306,
- "updated": "2026-12-28T16:10+05:00",
+ "total": 315,
+ "updated": "2026-12-29T15:44+05:00",
  "categories": [
   {
    "id": "ai",
