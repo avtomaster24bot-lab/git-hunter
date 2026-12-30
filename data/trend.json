@@ -1,23 +1,33 @@
 {
- "updated": "2026-12-29T15:44+05:00",
+ "updated": "2026-12-30T15:56+05:00",
  "items": [
   {
    "full_name": "fursonek/smooth",
    "url": "https://github.com/fursonek/smooth",
    "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-   "stars": 11349,
+   "stars": 12671,
    "language": "Rust",
-   "stars_per_day": 2516.0,
+   "stars_per_day": 2296.0,
    "image": "https://opengraph.githubassets.com/1/fursonek/smooth",
    "featured": false
+  },
+  {
+   "full_name": "andrew-babo/gflow4ai",
+   "url": "https://github.com/andrew-babo/gflow4ai",
+   "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+   "stars": 2125,
+   "language": "TypeScript",
+   "stars_per_day": 2028.1,
+   "image": "https://opengraph.githubassets.com/1/andrew-babo/gflow4ai",
+   "featured": true
   },
   {
    "full_name": "anomalyco/bloodshot",
    "url": "https://github.com/anomalyco/bloodshot",
    "description": "A code-first film studio written in Blood",
-   "stars": 6389,
+   "stars": 7262,
    "language": "C",
-   "stars_per_day": 1814.3,
+   "stars_per_day": 1603.2,
    "image": "https://opengraph.githubassets.com/1/anomalyco/bloodshot",
    "featured": false
   },
@@ -25,100 +35,90 @@
    "full_name": "yetone/alma",
    "url": "https://github.com/yetone/alma",
    "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-   "stars": 7914,
+   "stars": 8189,
    "language": "Go",
-   "stars_per_day": 1601.7,
+   "stars_per_day": 1376.5,
    "image": "https://opengraph.githubassets.com/1/yetone/alma",
    "featured": false
-  },
-  {
-   "full_name": "context-dot-dev/blood-browser",
-   "url": "https://github.com/context-dot-dev/blood-browser",
-   "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-   "stars": 4566,
-   "language": "JavaScript",
-   "stars_per_day": 1302.5,
-   "image": "https://opengraph.githubassets.com/1/context-dot-dev/blood-browser",
-   "featured": true
   },
   {
    "full_name": "zhinea/tinydroid",
    "url": "https://github.com/zhinea/tinydroid",
    "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-   "stars": 1205,
+   "stars": 3027,
    "language": "C",
-   "stars_per_day": 951.3,
+   "stars_per_day": 1330.7,
    "image": "https://opengraph.githubassets.com/1/zhinea/tinydroid",
+   "featured": true
+  },
+  {
+   "full_name": "context-dot-dev/blood-browser",
+   "url": "https://github.com/context-dot-dev/blood-browser",
+   "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+   "stars": 5193,
+   "language": "JavaScript",
+   "stars_per_day": 1150.5,
+   "image": "https://opengraph.githubassets.com/1/context-dot-dev/blood-browser",
    "featured": true
   },
   {
    "full_name": "NarYuki/Droidmony",
    "url": "https://github.com/NarYuki/Droidmony",
    "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
-   "stars": 829,
+   "stars": 2148,
    "language": "Kotlin",
-   "stars_per_day": 746.5,
+   "stars_per_day": 1013.8,
    "image": "https://opengraph.githubassets.com/1/NarYuki/Droidmony",
    "featured": false
-  },
-  {
-   "full_name": "andrew-babo/gflow4ai",
-   "url": "https://github.com/andrew-babo/gflow4ai",
-   "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
-   "stars": 633,
-   "language": "TypeScript",
-   "stars_per_day": 633.0,
-   "image": "https://opengraph.githubassets.com/1/andrew-babo/gflow4ai",
-   "featured": true
   },
   {
    "full_name": "everettjf/PocketNT",
    "url": "https://github.com/everettjf/PocketNT",
    "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
-   "stars": 1987,
+   "stars": 2847,
    "language": "C++",
-   "stars_per_day": 583.7,
+   "stars_per_day": 645.2,
    "image": "https://opengraph.githubassets.com/1/everettjf/PocketNT",
    "featured": true
+  },
+  {
+   "full_name": "anomalyco/switchblade",
+   "url": "https://github.com/anomalyco/switchblade",
+   "description": "A native keyboard launcher for macOS, Windows, and Linux, written in Blood.",
+   "stars": 703,
+   "language": "C",
+   "stars_per_day": 454.2,
+   "image": "https://opengraph.githubassets.com/1/anomalyco/switchblade",
+   "featured": false
   },
   {
    "full_name": "EddizEge/nobody",
    "url": "https://github.com/EddizEge/nobody",
    "description": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
-   "stars": 751,
+   "stars": 1060,
    "language": "TypeScript",
-   "stars_per_day": 475.8,
+   "stars_per_day": 409.8,
    "image": "https://opengraph.githubassets.com/1/EddizEge/nobody",
    "featured": false
   },
   {
-   "full_name": "brocketdesign/cat-cursor",
-   "url": "https://github.com/brocketdesign/cat-cursor",
-   "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
-   "stars": 1583,
-   "language": "Swift",
-   "stars_per_day": 365.8,
-   "image": "https://opengraph.githubassets.com/1/brocketdesign/cat-cursor",
-   "featured": false
-  },
-  {
-   "full_name": "andrewtdiz/anime-pilot",
-   "url": "https://github.com/andrewtdiz/anime-pilot",
-   "description": "An anime character built from code in Clay Engine",
-   "stars": 982,
-   "language": "TypeScript",
-   "stars_per_day": 298.8,
-   "image": "https://opengraph.githubassets.com/1/andrewtdiz/anime-pilot",
-   "featured": false
-  },
-  {
-   "full_name": "cihataykas/talktofit-3d-exercises",
-   "url": "https://github.com/cihataykas/talktofit-3d-exercises",
-   "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
-   "stars": 1517,
+   "full_name": "SandAI-org/MAGI-2",
+   "url": "https://github.com/SandAI-org/MAGI-2",
+   "description": "Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V)",
+   "stars": 734,
    "language": "Python",
-   "stars_per_day": 255.3,
-   "image": "https://opengraph.githubassets.com/1/cihataykas/talktofit-3d-exercises",
+   "stars_per_day": 393.1,
+   "image": "https://opengraph.githubassets.com/1/SandAI-org/MAGI-2",
+   "featured": false
+  },
+  {
+   "full_name": "WindySha/WinDroid",
+   "url": "https://github.com/WindySha/WinDroid",
+   "description": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
+   "stars": 819,
+   "language": "C++",
+   "stars_per_day": 391.8,
+   "image": "https://opengraph.githubassets.com/1/WindySha/WinDroid",
    "featured": false
   }
  ]

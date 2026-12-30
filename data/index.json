@@ -1,6 +1,21 @@
 {
  "days": [
   {
+   "date": "2026-12-30",
+   "count": 9,
+   "names": [
+    "LayoutXML/Umber-Finch-check",
+    "farrashaykar/not-just-x",
+    "zhengxinlan1995-code/Atelier-Canvas",
+    "erkamyaman/blood-native",
+    "ehmo/imsg",
+    "yyexee/pyrit",
+    "LeoBernazzoli/co-op",
+    "stefanpenner/carnage",
+    "bharinosha/security-audit-skill"
+   ]
+  },
+  {
    "date": "2026-12-29",
    "count": 9,
    "names": [
@@ -526,8 +541,8 @@
    ]
   }
  ],
- "total": 315,
- "updated": "2026-12-29T15:44+05:00",
+ "total": 324,
+ "updated": "2026-12-30T15:56+05:00",
  "categories": [
   {
    "id": "ai",
@@ -586,8 +601,8 @@
   }
  ],
  "last_stats": {
-  "ai": 9,
-  "fallback": 0,
+  "ai": 0,
+  "fallback": 9,
   "audio": 9
  }
 }
