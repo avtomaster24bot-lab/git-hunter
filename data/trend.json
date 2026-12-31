@@ -1,63 +1,53 @@
 {
- "updated": "2026-12-30T15:56+05:00",
+ "updated": "2026-12-31T15:30+05:00",
  "items": [
   {
-   "full_name": "fursonek/smooth",
-   "url": "https://github.com/fursonek/smooth",
-   "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-   "stars": 12671,
-   "language": "Rust",
-   "stars_per_day": 2296.0,
-   "image": "https://opengraph.githubassets.com/1/fursonek/smooth",
-   "featured": false
-  },
-  {
-   "full_name": "andrew-babo/gflow4ai",
-   "url": "https://github.com/andrew-babo/gflow4ai",
-   "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
-   "stars": 2125,
-   "language": "TypeScript",
-   "stars_per_day": 2028.1,
-   "image": "https://opengraph.githubassets.com/1/andrew-babo/gflow4ai",
+   "full_name": "DeadInternetStudios/wet-pixels",
+   "url": "https://github.com/DeadInternetStudios/wet-pixels",
+   "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+   "stars": 3101,
+   "language": "Python",
+   "stars_per_day": 3101.0,
+   "image": "https://opengraph.githubassets.com/1/DeadInternetStudios/wet-pixels",
    "featured": true
   },
   {
    "full_name": "anomalyco/bloodshot",
    "url": "https://github.com/anomalyco/bloodshot",
    "description": "A code-first film studio written in Blood",
-   "stars": 7262,
+   "stars": 8025,
    "language": "C",
-   "stars_per_day": 1603.2,
+   "stars_per_day": 1456.0,
    "image": "https://opengraph.githubassets.com/1/anomalyco/bloodshot",
-   "featured": false
-  },
-  {
-   "full_name": "yetone/alma",
-   "url": "https://github.com/yetone/alma",
-   "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-   "stars": 8189,
-   "language": "Go",
-   "stars_per_day": 1376.5,
-   "image": "https://opengraph.githubassets.com/1/yetone/alma",
    "featured": false
   },
   {
    "full_name": "zhinea/tinydroid",
    "url": "https://github.com/zhinea/tinydroid",
    "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-   "stars": 3027,
-   "language": "C",
-   "stars_per_day": 1330.7,
+   "stars": 4054,
+   "language": "Rust",
+   "stars_per_day": 1244.8,
    "image": "https://opengraph.githubassets.com/1/zhinea/tinydroid",
+   "featured": true
+  },
+  {
+   "full_name": "andrew-babo/gflow4ai",
+   "url": "https://github.com/andrew-babo/gflow4ai",
+   "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+   "stars": 2140,
+   "language": "TypeScript",
+   "stars_per_day": 1054.3,
+   "image": "https://opengraph.githubassets.com/1/andrew-babo/gflow4ai",
    "featured": true
   },
   {
    "full_name": "context-dot-dev/blood-browser",
    "url": "https://github.com/context-dot-dev/blood-browser",
    "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-   "stars": 5193,
+   "stars": 5701,
    "language": "JavaScript",
-   "stars_per_day": 1150.5,
+   "stars_per_day": 1037.3,
    "image": "https://opengraph.githubassets.com/1/context-dot-dev/blood-browser",
    "featured": true
   },
@@ -65,60 +55,70 @@
    "full_name": "NarYuki/Droidmony",
    "url": "https://github.com/NarYuki/Droidmony",
    "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
-   "stars": 2148,
+   "stars": 3004,
    "language": "Kotlin",
-   "stars_per_day": 1013.8,
+   "stars_per_day": 968.8,
    "image": "https://opengraph.githubassets.com/1/NarYuki/Droidmony",
+   "featured": false
+  },
+  {
+   "full_name": "AffPapa/Kaban",
+   "url": "https://github.com/AffPapa/Kaban",
+   "description": "Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.",
+   "stars": 950,
+   "language": "Swift",
+   "stars_per_day": 948.8,
+   "image": "https://opengraph.githubassets.com/1/AffPapa/Kaban",
+   "featured": true
+  },
+  {
+   "full_name": "xraymemory/shrooms.md",
+   "url": "https://github.com/xraymemory/shrooms.md",
+   "description": "LOG IN, TURN ON, FREAK OUT",
+   "stars": 813,
+   "language": null,
+   "stars_per_day": 813.0,
+   "image": "https://opengraph.githubassets.com/1/xraymemory/shrooms.md",
    "featured": false
   },
   {
    "full_name": "everettjf/PocketNT",
    "url": "https://github.com/everettjf/PocketNT",
    "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
-   "stars": 2847,
+   "stars": 3770,
    "language": "C++",
-   "stars_per_day": 645.2,
+   "stars_per_day": 698.9,
    "image": "https://opengraph.githubassets.com/1/everettjf/PocketNT",
    "featured": true
+  },
+  {
+   "full_name": "colombo-77/Trapman",
+   "url": "https://github.com/colombo-77/Trapman",
+   "description": "Endless honeypot maze for AI attack agents",
+   "stars": 1075,
+   "language": "JavaScript",
+   "stars_per_day": 419.5,
+   "image": "https://opengraph.githubassets.com/1/colombo-77/Trapman",
+   "featured": false
+  },
+  {
+   "full_name": "stlin256/paper-broadside",
+   "url": "https://github.com/stlin256/paper-broadside",
+   "description": "岸舰导弹-向海军论文开炮！ | Paper Broadside · Open research evidence registry",
+   "stars": 884,
+   "language": "JavaScript",
+   "stars_per_day": 419.1,
+   "image": "https://opengraph.githubassets.com/1/stlin256/paper-broadside",
+   "featured": false
   },
   {
    "full_name": "anomalyco/switchblade",
    "url": "https://github.com/anomalyco/switchblade",
    "description": "A native keyboard launcher for macOS, Windows, and Linux, written in Blood.",
-   "stars": 703,
+   "stars": 1004,
    "language": "C",
-   "stars_per_day": 454.2,
+   "stars_per_day": 396.9,
    "image": "https://opengraph.githubassets.com/1/anomalyco/switchblade",
-   "featured": false
-  },
-  {
-   "full_name": "EddizEge/nobody",
-   "url": "https://github.com/EddizEge/nobody",
-   "description": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
-   "stars": 1060,
-   "language": "TypeScript",
-   "stars_per_day": 409.8,
-   "image": "https://opengraph.githubassets.com/1/EddizEge/nobody",
-   "featured": false
-  },
-  {
-   "full_name": "SandAI-org/MAGI-2",
-   "url": "https://github.com/SandAI-org/MAGI-2",
-   "description": "Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V)",
-   "stars": 734,
-   "language": "Python",
-   "stars_per_day": 393.1,
-   "image": "https://opengraph.githubassets.com/1/SandAI-org/MAGI-2",
-   "featured": false
-  },
-  {
-   "full_name": "WindySha/WinDroid",
-   "url": "https://github.com/WindySha/WinDroid",
-   "description": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
-   "stars": 819,
-   "language": "C++",
-   "stars_per_day": 391.8,
-   "image": "https://opengraph.githubassets.com/1/WindySha/WinDroid",
    "featured": false
   }
  ]

@@ -1,6 +1,21 @@
 {
  "days": [
   {
+   "date": "2026-12-31",
+   "count": 9,
+   "names": [
+    "DeadInternetStudios/wet-pixels",
+    "AffPapa/Kaban",
+    "every-app/openhawk",
+    "EynaExp/reva",
+    "notef-neighbor/musedive-iphone",
+    "Evilenor/Dictagram",
+    "robin00795/gta6-real-car-logos",
+    "brunnojob/stackatlas",
+    "R3DRUN3/loop"
+   ]
+  },
+  {
    "date": "2026-12-30",
    "count": 9,
    "names": [
@@ -541,8 +556,8 @@
    ]
   }
  ],
- "total": 324,
- "updated": "2026-12-30T15:56+05:00",
+ "total": 333,
+ "updated": "2026-12-31T15:30+05:00",
  "categories": [
   {
    "id": "ai",
@@ -601,8 +616,8 @@
   }
  ],
  "last_stats": {
-  "ai": 0,
-  "fallback": 9,
+  "ai": 9,
+  "fallback": 0,
   "audio": 9
  }
 }
