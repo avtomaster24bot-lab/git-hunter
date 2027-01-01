@@ -1,6 +1,21 @@
 {
  "days": [
   {
+   "date": "2027-01-01",
+   "count": 9,
+   "names": [
+    "colombo-77/Trapman",
+    "KinGao294/voicedive",
+    "nassim-arifette/mobile-runner",
+    "kerpopule/pocket-avatar",
+    "unicodef1wn/aiskilltree",
+    "Hansolox80/gunwale",
+    "project820/anthill",
+    "AnaArsonist/ruido",
+    "Tencent/Admuse"
+   ]
+  },
+  {
    "date": "2026-12-31",
    "count": 9,
    "names": [
@@ -556,8 +571,8 @@
    ]
   }
  ],
- "total": 333,
- "updated": "2026-12-31T15:30+05:00",
+ "total": 342,
+ "updated": "2027-01-01T16:05+05:00",
  "categories": [
   {
    "id": "ai",
