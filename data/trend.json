@@ -1,13 +1,13 @@
 {
- "updated": "2027-01-01T16:05+05:00",
+ "updated": "2027-01-02T15:12+05:00",
  "items": [
   {
    "full_name": "DeadInternetStudios/wet-pixels",
    "url": "https://github.com/DeadInternetStudios/wet-pixels",
    "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
-   "stars": 4522,
+   "stars": 5709,
    "language": "Python",
-   "stars_per_day": 2601.5,
+   "stars_per_day": 2113.3,
    "image": "https://opengraph.githubassets.com/1/DeadInternetStudios/wet-pixels",
    "featured": true
   },
@@ -15,89 +15,49 @@
    "full_name": "zhinea/tinydroid",
    "url": "https://github.com/zhinea/tinydroid",
    "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-   "stars": 4778,
+   "stars": 5809,
    "language": "Rust",
-   "stars_per_day": 1116.1,
+   "stars_per_day": 1107.7,
    "image": "https://opengraph.githubassets.com/1/zhinea/tinydroid",
    "featured": true
+  },
+  {
+   "full_name": "achimala/superdream",
+   "url": "https://github.com/achimala/superdream",
+   "description": "An iOS emulator that gives classic games modern graphics.",
+   "stars": 1043,
+   "language": "Swift",
+   "stars_per_day": 858.5,
+   "image": "https://opengraph.githubassets.com/1/achimala/superdream",
+   "featured": false
   },
   {
    "full_name": "NarYuki/Droidmony",
    "url": "https://github.com/NarYuki/Droidmony",
    "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
-   "stars": 3470,
+   "stars": 3752,
    "language": "Kotlin",
-   "stars_per_day": 841.3,
+   "stars_per_day": 737.4,
    "image": "https://opengraph.githubassets.com/1/NarYuki/Droidmony",
    "featured": false
-  },
-  {
-   "full_name": "everettjf/PocketNT",
-   "url": "https://github.com/everettjf/PocketNT",
-   "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
-   "stars": 4782,
-   "language": "C++",
-   "stars_per_day": 745.0,
-   "image": "https://opengraph.githubassets.com/1/everettjf/PocketNT",
-   "featured": true
-  },
-  {
-   "full_name": "andrew-babo/gflow4ai",
-   "url": "https://github.com/andrew-babo/gflow4ai",
-   "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
-   "stars": 2166,
-   "language": "TypeScript",
-   "stars_per_day": 709.3,
-   "image": "https://opengraph.githubassets.com/1/andrew-babo/gflow4ai",
-   "featured": true
   },
   {
    "full_name": "mino-minomushi/NatuPy",
    "url": "https://github.com/mino-minomushi/NatuPy",
    "description": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
-   "stars": 2008,
+   "stars": 2821,
    "language": "Python",
-   "stars_per_day": 636.2,
+   "stars_per_day": 684.8,
    "image": "https://opengraph.githubassets.com/1/mino-minomushi/NatuPy",
    "featured": false
-  },
-  {
-   "full_name": "xraymemory/shrooms.md",
-   "url": "https://github.com/xraymemory/shrooms.md",
-   "description": "LOG IN, TURN ON, FREAK OUT",
-   "stars": 1116,
-   "language": null,
-   "stars_per_day": 618.3,
-   "image": "https://opengraph.githubassets.com/1/xraymemory/shrooms.md",
-   "featured": false
-  },
-  {
-   "full_name": "34306/jinsb",
-   "url": "https://github.com/34306/jinsb",
-   "description": "a random injection tool for sb and apps",
-   "stars": 1092,
-   "language": "Assembly",
-   "stars_per_day": 586.3,
-   "image": "https://opengraph.githubassets.com/1/34306/jinsb",
-   "featured": false
-  },
-  {
-   "full_name": "AffPapa/Kaban",
-   "url": "https://github.com/AffPapa/Kaban",
-   "description": "Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.",
-   "stars": 1163,
-   "language": "Swift",
-   "stars_per_day": 574.2,
-   "image": "https://opengraph.githubassets.com/1/AffPapa/Kaban",
-   "featured": true
   },
   {
    "full_name": "anomalyco/bleed",
    "url": "https://github.com/anomalyco/bleed",
    "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
-   "stars": 1432,
+   "stars": 2367,
    "language": null,
-   "stars_per_day": 503.3,
+   "stars_per_day": 621.5,
    "image": "https://opengraph.githubassets.com/1/anomalyco/bleed",
    "featured": false
   },
@@ -105,21 +65,61 @@
    "full_name": "colombo-77/Trapman",
    "url": "https://github.com/colombo-77/Trapman",
    "description": "Endless honeypot maze for AI attack agents",
-   "stars": 1662,
+   "stars": 2795,
    "language": "JavaScript",
-   "stars_per_day": 463.4,
+   "stars_per_day": 614.3,
    "image": "https://opengraph.githubassets.com/1/colombo-77/Trapman",
    "featured": true
   },
   {
-   "full_name": "anomalyco/switchblade",
-   "url": "https://github.com/anomalyco/switchblade",
-   "description": "A native keyboard launcher for macOS, Windows, and Linux, written in Blood.",
-   "stars": 1221,
-   "language": "C",
-   "stars_per_day": 343.6,
-   "image": "https://opengraph.githubassets.com/1/anomalyco/switchblade",
+   "full_name": "andrew-babo/gflow4ai",
+   "url": "https://github.com/andrew-babo/gflow4ai",
+   "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+   "stars": 2182,
+   "language": "TypeScript",
+   "stars_per_day": 543.2,
+   "image": "https://opengraph.githubassets.com/1/andrew-babo/gflow4ai",
+   "featured": true
+  },
+  {
+   "full_name": "34306/jinsb",
+   "url": "https://github.com/34306/jinsb",
+   "description": "a random injection tool for sb and apps",
+   "stars": 1467,
+   "language": "Assembly",
+   "stars_per_day": 519.2,
+   "image": "https://opengraph.githubassets.com/1/34306/jinsb",
    "featured": false
+  },
+  {
+   "full_name": "Accio-org/SkyCUA",
+   "url": "https://github.com/Accio-org/SkyCUA",
+   "description": "⚡ SkyCUA | Real-time computer use — act fast, think when needed.",
+   "stars": 1377,
+   "language": "Python",
+   "stars_per_day": 493.6,
+   "image": "https://opengraph.githubassets.com/1/Accio-org/SkyCUA",
+   "featured": false
+  },
+  {
+   "full_name": "chayanforyou/OpenScanner",
+   "url": "https://github.com/chayanforyou/OpenScanner",
+   "description": "A free, open source alternative to paid scanner apps. Scan, clean up, edit and share documents on Android and iOS, fully offline. No account, no ads.",
+   "stars": 945,
+   "language": "Kotlin",
+   "stars_per_day": 473.1,
+   "image": "https://opengraph.githubassets.com/1/chayanforyou/OpenScanner",
+   "featured": true
+  },
+  {
+   "full_name": "AffPapa/Kaban",
+   "url": "https://github.com/AffPapa/Kaban",
+   "description": "Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.",
+   "stars": 1295,
+   "language": "Swift",
+   "stars_per_day": 433.3,
+   "image": "https://opengraph.githubassets.com/1/AffPapa/Kaban",
+   "featured": true
   }
  ]
 }

@@ -1,6 +1,21 @@
 {
  "days": [
   {
+   "date": "2027-01-02",
+   "count": 9,
+   "names": [
+    "chayanforyou/OpenScanner",
+    "thumanggors/cancut",
+    "lusor-ai/phone-cli",
+    "forgoneops/blood-craft-anything",
+    "xzx34/PaperDraw",
+    "openindo/openindo.com",
+    "lhjyxy/GitApps",
+    "feiniaonn/WallForge",
+    "DooperJ/MCU2-CarPlay"
+   ]
+  },
+  {
    "date": "2027-01-01",
    "count": 9,
    "names": [
@@ -571,8 +586,8 @@
    ]
   }
  ],
- "total": 342,
- "updated": "2027-01-01T16:05+05:00",
+ "total": 351,
+ "updated": "2027-01-02T15:12+05:00",
  "categories": [
   {
    "id": "ai",
